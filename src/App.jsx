@@ -10,6 +10,7 @@ import {
 } from "react-router-dom";
 
 import Home from "./pages/Home";
+import Snowfall from "./components/Snowfall/Snowfall";
 import RouteTracker from "./analytics/RouteTracker";
 import { initGA } from "./analytics/analytics";
 import { initPixel } from "./analytics/metaPixel";
@@ -23,6 +24,7 @@ function App() {
   return (
     <BrowserRouter>
       <RouteTracker />
+      <Snowfall />
 
       <Routes>
         <Route
